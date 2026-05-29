@@ -315,7 +315,7 @@ class _NotificationCard extends StatelessWidget {
         color: AppColors.card,
         borderRadius: BorderRadius.circular(22),
         border: Border.all(
-          color: isUnread ? AppColors.primary.withOpacity(0.35) : AppColors.border,
+          color: isUnread ? AppColors.primary.withValues(alpha: 0.35) : AppColors.border,
         ),
         boxShadow: const [
           BoxShadow(

@@ -164,7 +164,7 @@ class _LoginPageState extends State<LoginPage> {
                 Container(
                   padding: const EdgeInsets.symmetric(vertical: 14),
                   decoration: BoxDecoration(
-                    color: AppColors.softPink.withOpacity(0.45),
+                    color: AppColors.softPink.withValues(alpha: 0.45),
                     borderRadius: BorderRadius.circular(16),
                   ),
                   child: Row(

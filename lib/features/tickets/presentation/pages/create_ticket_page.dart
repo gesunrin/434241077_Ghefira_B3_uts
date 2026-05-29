@@ -107,7 +107,7 @@ class _CreateTicketPageState extends State<CreateTicketPage> {
                             _buildLabel('Kategori'),
                             const SizedBox(height: 8),
                             DropdownButtonFormField<String>(
-                              value: selectedCategory,
+                              initialValue: selectedCategory,
                               icon: const Icon(
                                 Icons.keyboard_arrow_down_rounded,
                                 color: AppColors.textSecondary,
@@ -132,7 +132,7 @@ class _CreateTicketPageState extends State<CreateTicketPage> {
                             _buildLabel('Prioritas'),
                             const SizedBox(height: 8),
                             DropdownButtonFormField<String>(
-                              value: selectedPriority,
+                              initialValue: selectedPriority,
                               icon: const Icon(
                                 Icons.keyboard_arrow_down_rounded,
                                 color: AppColors.textSecondary,
